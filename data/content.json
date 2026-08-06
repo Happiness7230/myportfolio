@@ -1,0 +1,222 @@
+{
+  "profile": {
+    "name": "Obochi Happiness Adah",
+    "firstName": "Obochi Happiness",
+    "lastName": "Adah",
+    "roles": ["Backend Developer", "Full-Stack Software Engineer", "Systems Architect"],
+    "tagline": "Developed scalable backend systems leveraging Python for core services and Node.js for high-concurrency logic. Optimized database schemas, non-blocking APIs, Docker & Kubernetes deployments.",
+    "location": "Akure, Nigeria",
+    "phone": "07057711004",
+    "email": "obochihappiness180@gmail.com",
+    "github": "https://github.com/happiness7230",
+    "githubLabel": "github.com/happiness7230",
+    "linkedin": "https://linkedin.com/in/happiness.obochi/",
+    "linkedinLabel": "linkedin.com/in/happiness.obochi/",
+    "medium": "https://medium.com/@obochihappiness180",
+    "mediumLabel": "medium.com/@obochihappiness180",
+    "linktree": "https://linktr.ee/Happiness.Obochi",
+    "linktreeLabel": "linktr.ee/Happiness.Obochi",
+    "instagram": "https://www.instagram.com/happiness.obochi",
+    "youtube": "https://www.youtube.com/@happinessobochi5961",
+    "tiktok": "https://www.tiktok.com/@happyempire_5.0",
+    "twitter": "https://x.com/ObochiHapp8226?t=Pio8CkadJzZ4d-5RPb6qcg&s=09",
+    "facebook": "https://www.facebook.com/happiness.obochi",
+    "resumeUrl": "docs/Obochi_Happiness_CV_7_13_2026.pdf",
+    "stats": [
+      { "value": "3+", "label": "Years experience" },
+      { "value": "ALX", "label": "Backend Software Engineer" },
+      { "value": "NG", "label": "Based in Nigeria" }
+    ],
+    "socialLinks": [
+      { "platform": "GitHub", "url": "https://github.com/happiness7230", "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13/icons/github.svg", "tag": "Code & Open Source", "handle": "@happiness7230" },
+      { "platform": "LinkedIn", "url": "https://linkedin.com/in/happiness.obochi/", "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13/icons/linkedin.svg", "tag": "Professional Network", "handle": "happiness.obochi" },
+      { "platform": "Medium", "url": "https://medium.com/@obochihappiness180", "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13/icons/medium.svg", "tag": "Technical Writing & Articles", "handle": "@obochihappiness180" },
+      { "platform": "YouTube", "url": "https://www.youtube.com/@happinessobochi5961", "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13/icons/youtube.svg", "tag": "Videos & Tech Talks", "handle": "@happinessobochi5961" },
+      { "platform": "X / Twitter", "url": "https://x.com/ObochiHapp8226?t=Pio8CkadJzZ4d-5RPb6qcg&s=09", "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13/icons/x.svg", "tag": "Tech Insights & Thought", "handle": "@ObochiHapp8226" },
+      { "platform": "Instagram", "url": "https://www.instagram.com/happiness.obochi", "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13/icons/instagram.svg", "tag": "Community & Life Highlights", "handle": "@happiness.obochi" },
+      { "platform": "TikTok", "url": "https://cdn.jsdelivr.net/npm/simple-icons@13/icons/tiktok.svg", "tag": "Short Videos & Creative Energy", "handle": "@happyempire_5.0" },
+      { "platform": "Facebook", "url": "https://www.facebook.com/happiness.obochi", "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13/icons/facebook.svg", "tag": "Community Connections", "handle": "happiness.obochi" },
+      { "platform": "Linktree", "url": "https://linktr.ee/Happiness.Obochi", "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13/icons/linktree.svg", "tag": "All Links Hub", "handle": "Happiness.Obochi" }
+    ],
+    "beyondTech": {
+      "headline": "Beyond Code — Community Leader, Facilitator & Impact Creator",
+      "summary": "Beyond software engineering, I create opportunities, facilitate technical training, step into leadership roles, and champion environmental sustainability.",
+      "pillars": [
+        {
+          "title": "Technical Mentorship & Facilitation",
+          "desc": "Facilitated system design training sessions, guiding upcoming developers through non-blocking APIs, database architecture, and software design principles."
+        },
+        {
+          "title": "Leadership & Proven Responsibility",
+          "desc": "Served in key leadership roles—from Senior Prefect during school to General Secretary in the Young African Leaders Initiative (YALI Network) Ondo Hub."
+        },
+        {
+          "title": "Environmental & Climate Action",
+          "desc": "Actively volunteered in environmental initiatives, coordinating community partnerships, plastic recycling campaigns, and sustainability programs."
+        },
+        {
+          "title": "Opportunity Creation & Deep Systems Thinking",
+          "desc": "I prefer creating opportunities over just finding them, and I ask deep, fundamental questions to understand how entire systems function from the ground up."
+        }
+      ]
+    }
+  },
+  "skills": [
+    { "name": "Python", "category": "backend", "icon": "https://cdn.simpleicons.org/python" },
+    { "name": "Node.js", "category": "backend", "icon": "https://cdn.simpleicons.org/nodedotjs" },
+    { "name": "Django", "category": "backend", "icon": "https://cdn.simpleicons.org/django" },
+    { "name": "Express.js", "category": "backend", "icon": "https://cdn.simpleicons.org/express/white" },
+    { "name": "Flask", "category": "backend", "icon": "https://cdn.simpleicons.org/flask/white" },
+    { "name": "Celery", "category": "backend", "icon": "https://cdn.simpleicons.org/celery" },
+    { "name": "REST APIs", "category": "backend", "icon": "https://cdn.simpleicons.org/openapiinitiative" },
+    { "name": "GraphQL", "category": "backend", "icon": "https://cdn.simpleicons.org/graphql" },
+
+    { "name": "PostgreSQL", "category": "backend", "icon": "https://cdn.simpleicons.org/postgresql" },
+    { "name": "MySQL", "category": "backend", "icon": "https://cdn.simpleicons.org/mysql" },
+    { "name": "MongoDB", "category": "backend", "icon": "https://cdn.simpleicons.org/mongodb" },
+    { "name": "Redis", "category": "backend", "icon": "https://cdn.simpleicons.org/redis" },
+
+    { "name": "JavaScript", "category": "frontend", "icon": "https://cdn.simpleicons.org/javascript" },
+    { "name": "TypeScript", "category": "frontend", "icon": "https://cdn.simpleicons.org/typescript" },
+    { "name": "Next.js", "category": "frontend", "icon": "https://cdn.simpleicons.org/nextdotjs/white" },
+    { "name": "HTML/CSS", "category": "frontend", "icon": "https://cdn.simpleicons.org/html5" },
+
+    { "name": "Docker", "category": "cloud", "icon": "https://cdn.simpleicons.org/docker" },
+    { "name": "Kubernetes", "category": "cloud", "icon": "https://cdn.simpleicons.org/kubernetes" },
+    { "name": "Git / GitHub", "category": "cloud", "icon": "https://cdn.simpleicons.org/git" },
+    { "name": "Bash Scripting", "category": "cloud", "icon": "https://cdn.simpleicons.org/gnubash" },
+    { "name": "n8n Automation", "category": "cloud", "icon": "https://cdn.simpleicons.org/n8n" },
+    { "name": "OpenAI API", "category": "cloud", "icon": "https://cdn.simpleicons.org/openai/white" },
+
+    { "name": "Trello", "category": "tools", "icon": "https://cdn.simpleicons.org/trello" },
+    { "name": "Slack", "category": "tools", "icon": "https://cdn.simpleicons.org/slack" }
+  ],
+  "experience": [
+    {
+      "title": "Backend Developer",
+      "tags": ["Volunteer", "Microservices"],
+      "company": "Mikaelson Initiative",
+      "location": "Remote",
+      "description": "Engineered scalable backend infrastructure for a social productivity platform using Express.js and TypeScript. Designed database schemas using MongoDB and implemented Redis caching to accelerate system response times.",
+      "tech": ["Express.js", "TypeScript", "MongoDB", "Redis", "REST APIs"]
+    },
+    {
+      "title": "Certificate in Backend Software Engineering",
+      "tags": ["ALX Africa", "Specialization"],
+      "company": "ALX Software Engineering Program",
+      "location": "Remote",
+      "description": "Gained advanced proficiency in managing relational and non-relational databases, system architecture, Linux environments, data structures, and complex project structures.",
+      "tech": ["Python", "Django", "Flask", "SQL", "Docker", "Git", "REST APIs"]
+    },
+    {
+      "title": "Virtual Assistant & Web Optimization",
+      "tags": ["Digital Operations"],
+      "company": "Centre for Storytelling and Development Initiative (NGO)",
+      "location": "Remote",
+      "description": "Managed and updated the organization's website, modernizing digital platforms, structuring operational workflows, and automating communications.",
+      "tech": ["Web Management", "Workflow Automation", "SEO"]
+    },
+    {
+      "title": "General Secretary (2024 - 2025)",
+      "tags": ["Leadership", "YALI Network"],
+      "company": "Young African Leaders Initiative (YALI Network) Ondo Hub",
+      "location": "Akure, Nigeria",
+      "description": "Led multi-person teams driving grassroots engagement, sustainable recycling initiatives, and community partnerships.",
+      "tech": ["Project Management", "Team Leadership", "Operations"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Python Flask Search Engine",
+      "group": "backend",
+      "tabLabel": "flask-search-engine",
+      "repo": "https://github.com/Happiness7230/Henzai.git",
+      "tags": ["Python", "Flask", "Search Engine"],
+      "title": "Python & Flask Search Engine",
+      "summary": "A fast search engine service with custom indexing and document retrieval built using Python and Flask.",
+      "problem": "Efficient data retrieval requires custom tokenization, inverted indexing, and rapid query parsing without heavy external database dependencies.",
+      "approach": "Engineered an in-memory inverted index and query matching engine in Python wrapped with a Flask REST API and interactive search web interface.",
+      "tech": ["Python", "Flask", "Search Algorithms", "REST APIs", "HTML/CSS"],
+      "featured": true
+    },
+    {
+      "name": "Airbnb Clone",
+      "group": "backend",
+      "tabLabel": "airbnb-clone",
+      "repo": "https://github.com/Happiness7230/airbnb-clone-project.git",
+      "tags": ["Python", "Django", "Celery"],
+      "title": "Airbnb Clone Platform",
+      "summary": "Scalable booking engine with user auth, property listings, real-time reservations, and async payments.",
+      "problem": "High concurrency reservation systems require robust locking, asynchronous notifications, and strict transactional consistency.",
+      "approach": "Architected using Django and MySQL. Integrated Celery for async task processing (email notifications, payment updates), Chapa payment gateway, and containerized via Docker and Kubernetes.",
+      "tech": ["Python", "Django", "MySQL", "Celery", "Chapa Gateway", "Docker", "Kubernetes"],
+      "featured": true
+    },
+    {
+      "name": "SlashDash - Salesforce Sales Leaderboard",
+      "group": "backend",
+      "tabLabel": "sales-leaderboard",
+      "repo": "https://github.com/Happiness7230/SlashDash.git",
+      "tags": ["Node.js", "Salesforce"],
+      "title": "Salesforce-Integrated Sales Leaderboard",
+      "summary": "Fundraising & data tracking system eliminating fragmented data silos.",
+      "problem": "Donor metrics and sales data were scattered across disparate systems without unified real-time reporting.",
+      "approach": "Built a backend tracking system with server-side logic in Node.js and Express.js, linking Salesforce data to automated leaderboard visualizations.",
+      "tech": ["Node.js", "Express.js", "MySQL", "Salesforce API", "REST APIs"],
+      "featured": true
+    },
+    {
+      "name": "Airtime-to-Cash Conversion App",
+      "group": "fintech",
+      "tabLabel": "airtime-cash",
+      "repo": "https://github.com/happiness7230",
+      "tags": ["FinTech", "Node.js"],
+      "title": "Airtime-to-Cash Financial Gateway",
+      "summary": "High-frequency financial transaction backend ensuring 0% data loss.",
+      "problem": "Financial conversion pipelines require fault-tolerant transactions and sub-second validation.",
+      "approach": "Developed robust API error handling, rate-limiting, and state verification to ensure reliable conversion processing.",
+      "tech": ["JavaScript", "Node.js", "Express.js", "REST APIs"],
+      "featured": true
+    },
+    {
+      "name": "Marcus Memory Medical App",
+      "group": "healthcare",
+      "tabLabel": "marcus-memory",
+      "repo": "https://github.com/happiness7230",
+      "tags": ["Healthcare", "Hackathon"],
+      "title": "Marcus Memory Medical Utility",
+      "summary": "Specialized medical utility app built under high-pressure hackathon timeline.",
+      "problem": "Translating unique medical constraints into simple user workflows under sub-second response limits.",
+      "approach": "Implemented a clean RESTful API architecture maintaining sub-second response times.",
+      "tech": ["Node.js", "Express.js", "MySQL", "REST APIs"],
+      "featured": false
+    }
+  ],
+  "about": {
+    "intro": "Backend Developer specializing in building high-performance APIs, database modeling, microservices, and automated workflows.",
+    "howItStarted": "I engineer core backend services leveraging Python, Django, Flask, Node.js, and Express.js, with database optimization in PostgreSQL, MySQL, MongoDB, and Redis.",
+    "cards": [
+      {
+        "eyebrow": "SYSTEM ARCHITECTURE",
+        "title": "Scalable & Reliable Backend Infrastructure",
+        "body": "Engineering microservices, non-blocking APIs, database schemas, and caching mechanisms designed for fault tolerance and high concurrency."
+      },
+      {
+        "eyebrow": "DEVOPS & CONTAINERIZATION",
+        "title": "Docker & Kubernetes Deployment",
+        "body": "Containerizing applications for consistent development, testing, and production environments with CI/CD and automated pipelines."
+      },
+      {
+        "eyebrow": "AI & WORKFLOW AUTOMATION",
+        "title": "Agentic Workflows & OpenAI APIs",
+        "body": "Integrating Gen AI tools, n8n automations, and prompt engineering into operational software flows."
+      },
+      {
+        "eyebrow": "ACADEMIC BACKGROUND",
+        "title": "B.Tech & ALX Software Engineering",
+        "body": "2nd Class Upper Division B.Tech in Ecotourism and Wildlife Management (FUTA) combined with rigorous ALX Backend Software Engineering Certification."
+      }
+    ],
+    "growth": ["Python & Flask/Django", "Node.js & Express", "PostgreSQL & MySQL", "MongoDB & Redis", "Docker & Kubernetes", "n8n & AI Automation"]
+  }
+}

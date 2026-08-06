@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Obochi Happiness Adah</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <!-- Ambient Glow Background Blobs -->
+  <div class="ambient-blobs">
+    <div class="blob-a"></div>
+    <div class="blob-b"></div>
+  </div>
+
+  <canvas id="bg-canvas"></canvas>
+
+  <header class="site-nav">
+    <div class="nav-inner">
+      <div class="brand">
+        <img src="docs/profile%20picture.png" alt="Obochi Happiness" class="profile-logo-img" id="logo-pfp">
+        <a href="index.html">Obochi <span class="accent">Happiness</span></a>
+      </div>
+      <nav class="nav-links primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="work.html">Work</a>
+        <a href="socials.html">Socials</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:8px">
+        <button class="theme-toggle" title="Toggle theme" aria-label="Toggle theme">◐</button>
+        <button class="nav-toggle" aria-label="Toggle navigation menu">☰</button>
+      </div>
+    </div>
+    <nav class="nav-links mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="work.html">Work</a>
+      <a href="socials.html">Socials</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section style="padding-top:130px">
+      <div class="wrap">
+        <div class="eyebrow">01 / ABOUT</div>
+        <h1 style="margin-top:12px">Hi, I'm <span class="text-gradient">Happiness.</span></h1>
+        <p style="max-width:680px;font-size:1.15rem;margin-top:16px" data-about-intro>
+          A full-stack software engineer and community leader who loves constructing clean backend systems, search engines, and facilitating technical mentorship.
+        </p>
+
+        <div style="margin-top:48px">
+          <div class="eyebrow">HOW IT STARTED</div>
+          <p style="margin-top:12px;max-width:720px;font-size:1.05rem;line-height:1.7" data-about-started>
+            My passion for technology began with discovering how code transforms abstract logic into functioning tools. Over the years, I've deepened my expertise in systems engineering, backend API development, search algorithms, databases, and microservices architecture.
+          </p>
+        </div>
+
+        <div class="projects-grid" style="margin-top:40px">
+          <div style="border:1px solid var(--line-strong);padding:24px;border-radius:16px;background:var(--panel)">
+            <div class="eyebrow" style="margin-bottom:8px">THE CRAFT</div>
+            <h3>Solid Software Architecture</h3>
+            <p style="margin-top:8px">Decoupling business logic from infrastructure, writing modular REST APIs, and enforcing high code quality.</p>
+          </div>
+          <div style="border:1px solid var(--line-strong);padding:24px;border-radius:16px;background:var(--panel)">
+            <div class="eyebrow" style="margin-bottom:8px">BEYOND CODE</div>
+            <h3>Leadership &amp; Community Impact</h3>
+            <p style="margin-top:8px">Facilitating system design training, leading youth initiatives, and volunteering in environmental sustainability programs.</p>
+          </div>
+        </div>
+
+        <div class="btn-row" style="margin-top:40px">
+          <a href="work.html" class="btn btn-primary">See my work →</a>
+          <a href="socials.html" class="btn btn-outline">Explore Socials Page →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© 2026 Obochi Happiness Adah</span>
+      <div class="footer-links">
+        <a data-github-link href="#" target="_blank" rel="noopener">GitHub</a>
+        <a data-linkedin-link href="#" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="socials.html">Socials Page</a>
+        <a data-mailto href="#">Email</a>
+      </div>
+      <a href="#top">back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
