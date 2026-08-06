@@ -42,3 +42,5 @@ piplog.txt
 *.zip
 *.rar
 *.tar.gz
+.vercel
+.env*

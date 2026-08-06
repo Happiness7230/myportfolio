@@ -410,7 +410,7 @@ section {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
   align-items: center;
   gap: 48px;
   width: 100%;
@@ -615,7 +615,7 @@ section {
 
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 160px), 1fr));
   gap: 12px;
   width: 100%;
   max-width: 960px;
@@ -667,7 +667,7 @@ section {
 /* Projects grid */
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr));
   gap: 20px;
   width: 100%;
   max-width: 1100px;
@@ -835,7 +835,7 @@ section {
 
 .beyond-tech-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
   gap: 16px;
   margin: 24px 0 36px;
 }
@@ -857,7 +857,7 @@ section {
 
 .socials-grid-cards {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
   gap: 14px;
 }
 
@@ -942,11 +942,24 @@ footer {
 
 .footer-links {
   display: flex;
+  flex-wrap: wrap;
   gap: 18px;
 }
 
 .footer-links a:hover {
   color: var(--text);
+}
+
+/* Contact Info List */
+.contact-info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+}
+
+.contact-info-row.bordered {
+  border-top: 1px solid var(--line);
 }
 
 /* Profile Logo & Lightbox Styles */
@@ -1016,4 +1029,23 @@ footer {
 .pfp-lightbox-close:hover {
   opacity: 1;
   transform: scale(1.1);
+}
+
+/* Mobile Responsiveness & Alignment Adjustments */
+@media (max-width: 768px) {
+  .contact-info-row {
+    justify-content: flex-start;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+  .footer-links {
+    justify-content: center;
+  }
 }
